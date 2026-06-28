@@ -327,7 +327,7 @@ export default function App() {
                   <div style={{ position: 'relative' }}>
                     <Smartphone style={{ position: 'absolute', left: 14, top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} size={18} />
                     <input
-                      type="tel" placeholder="e.g. 0791860050"
+                      type="tel" placeholder="e.g. 0700000000"
                       style={{ paddingLeft: 44 }}
                       value={userData.phone}
                       onChange={e => setUserData({ ...userData, phone: e.target.value })}
